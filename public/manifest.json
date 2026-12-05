@@ -1,6 +1,6 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "Marvel Characters",
+  "name": "Playing with Marvel API",
   "icons": [
     {
       "src": "favicon.ico",

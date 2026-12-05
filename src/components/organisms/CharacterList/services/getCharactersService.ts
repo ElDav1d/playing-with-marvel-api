@@ -8,7 +8,6 @@ import {
   FetchingOrder,
   ICharacterItem,
 } from '@/components/pages/Characters/interfaces/characters';
-import { Bugfender } from '@bugfender/sdk';
 import mockCharacters from '../mocks/mockCharactersAZ.json';
 
 export interface IGetCharactersServiceProps {
@@ -54,14 +53,11 @@ const getCharactersService = async ({
       return hasMoreResults ? pageParam + 1 : null;
     };
 
-    Bugfender.log(`Characters fetched: ${paginatedCharacters.length}`);
-
     return {
       characters: paginatedCharacters,
       nextCursor: getNextCursor(),
     };
   } catch (error) {
-    Bugfender.error(error);
     console.log(error);
   }
 };
