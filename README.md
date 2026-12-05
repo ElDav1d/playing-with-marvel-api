@@ -1,5 +1,7 @@
 # Playing With Marvel API
 
+Live demo: https://eldav1d.github.io/playing-with-marvel-api/
+
 ---
 
 ## ⚠️ Important Note: Mock Data
