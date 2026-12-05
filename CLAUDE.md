@@ -39,7 +39,6 @@ A React TypeScript web application that mimics the Marvel Characters page, focus
 - **UI Library**: eldav1d-marvel-ui 1.1.4 (custom)
 - **Testing**: Jest + React Testing Library
 - **Code Quality**: ESLint + Prettier
-- **Error Tracking**: Bugfender SDK 2.3.0
 
 ### Key Features
 - Character search by name
@@ -79,7 +78,7 @@ src/
 │   └── testHelpers.ts   # Jest/Testing utilities
 │
 ├── App.tsx             # Root component (routing + React Query setup)
-├── index.tsx           # Entry point (Bugfender initialization)
+├── index.tsx           # Entry point
 ├── setupTests.ts       # Jest configuration
 └── index.css           # Global styles
 ```
@@ -1071,7 +1070,7 @@ npm run build
 | File | Purpose |
 |------|---------|
 | `src/App.tsx` | Root component, routing, React Query |
-| `src/index.tsx` | Entry point, Bugfender init |
+| `src/index.tsx` | Entry point |
 | `src/setupTests.ts` | Jest global setup |
 | `src/utils/constants.ts` | API URLs, UI strings, breakpoints |
 | `src/types/globals.ts` | Global TypeScript types |
