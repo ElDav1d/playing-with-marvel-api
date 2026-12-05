@@ -36,7 +36,7 @@ const PIC_VARIANT_WIDTHS: PicVariantWidths = {
 /* eslint-enable camelcase */
 
 const PIC_FALLBACK: Thumbnail = {
-  path: 'http://i.annihil.us/u/prod/marvel/i/mg/b/40/image_not_available',
+  path: 'https://i.annihil.us/u/prod/marvel/i/mg/b/40/image_not_available',
   extension: 'jpg',
 };
 /**
